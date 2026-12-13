@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.Theme.ListLab" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#2E7D5B</item>
+        <item name="colorPrimaryVariant">#1E5A41</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F2A65A</item>
+        <item name="android:statusBarColor">#1E5A41</item>
+        <item name="android:navigationBarColor">#F6F7F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.ListLab" parent="Base.Theme.ListLab" />
+</resources>

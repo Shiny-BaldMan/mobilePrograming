@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F4F8F5" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="고양이 품종 노트" android:textColor="#1E3A2F" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:id="@+id/selectedText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="항목을 눌러 선택한 뒤 수정하거나 삭제하세요." android:textColor="#4F5D56" android:textSize="15sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+        <Button android:id="@+id/addButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:layout_weight="1" android:minHeight="52dp" android:text="추가" android:textAllCaps="false" />
+        <Button android:id="@+id/editButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:minHeight="52dp" android:text="수정" android:textAllCaps="false" />
+        <Button android:id="@+id/deleteButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:layout_weight="1" android:minHeight="52dp" android:text="삭제" android:textAllCaps="false" />
+    </LinearLayout>
+    <ListView android:id="@+id/catList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="12dp" android:layout_weight="1" android:choiceMode="singleChoice" android:divider="@android:color/transparent" android:dividerHeight="8dp" android:listSelector="@android:color/transparent" />
+</LinearLayout>
