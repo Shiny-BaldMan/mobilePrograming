@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F3F7FB" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="숫자 야구" android:textColor="#14324A" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="서로 다른 세 자리 숫자를 맞혀 보세요. 맞히면 기록이 PHP 서버에 저장됩니다." android:textColor="#52616F" android:textSize="15sp" />
+    <EditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="이름" android:inputType="textPersonName" android:singleLine="true" />
+    <EditText android:id="@+id/guessInput" android:layout_width="220dp" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:gravity="center" android:hint="세 자리 숫자" android:imeOptions="actionDone" android:inputType="number" android:letterSpacing="0.3" android:maxLength="3" android:singleLine="true" android:textSize="26sp" />
+    <Button android:id="@+id/checkButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="확인" android:textAllCaps="false" />
+    <TextView android:id="@+id/resultText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:text="결과가 여기에 표시됩니다." android:textColor="#14324A" android:textSize="20sp" android:textStyle="bold" />
+    <TextView android:id="@+id/historyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:lineSpacingExtra="2dp" android:textColor="#52616F" android:textSize="15sp" />
+    <Button android:id="@+id/highScoreButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="52dp" android:text="최고 기록 보기" android:textAllCaps="false" />
+</LinearLayout>
+</ScrollView>

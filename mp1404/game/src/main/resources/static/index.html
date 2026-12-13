@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숫자 맞히기 게임</title>
+<style>
+  body { font-family: sans-serif; background:#f4f6fa; display:flex; justify-content:center; padding:40px 16px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,.08); padding:28px; width:100%; max-width:380px; text-align:center; }
+  h1 { font-size:22px; margin:0 0 16px; }
+  input { width:120px; padding:10px; font-size:18px; text-align:center; border:1px solid #ccc; border-radius:8px; }
+  button { padding:10px 16px; font-size:16px; border:0; border-radius:8px; background:#3b6ef5; color:#fff; cursor:pointer; margin:4px; }
+  button:disabled { background:#aab; cursor:default; }
+  #msg { font-size:20px; font-weight:bold; min-height:28px; margin:18px 0 6px; white-space:pre-line; }
+  #tries { color:#666; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🎯 숫자 맞히기 (1~100)</h1>
+  <button id="start">게임 시작</button>
+  <div style="margin-top:16px">
+    <input id="num" type="number" min="1" max="100" disabled>
+    <button id="guess" disabled>확인</button>
+  </div>
+  <div id="msg"></div>
+  <div id="tries"></div>
+</div>
+<script>
+  const $ = id => document.getElementById(id);
+  const setPlaying = on => { $('num').disabled = !on; $('guess').disabled = !on; if (on) $('num').focus(); };
+
+  $('start').onclick = async () => {
+    const res = await fetch('/game/start');
+    $('msg').textContent = await res.text();
+    $('tries').textContent = '';
+    $('num').value = '';
+    setPlaying(true);
+  };
+
+  async function guess() {
+    const n = $('num').value;
+    if (!n) return;
+    const res = await fetch('/game/guess?number=' + encodeURIComponent(n));
+    const r = await res.json();
+    $('msg').textContent = r.message;
+    $('tries').textContent = '시도 횟수: ' + r.attempts;
+    $('num').value = '';
+    if (r.correct) { setPlaying(false); $('start').textContent = '다시 시작'; }
+    else $('num').focus();
+  }
+  $('guess').onclick = guess;
+  $('num').addEventListener('keydown', e => { if (e.key === 'Enter') guess(); });
+</script>
+</body>
+</html>

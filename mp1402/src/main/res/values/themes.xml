@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.Theme.NetLab" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#1D6FA3</item>
+        <item name="colorPrimaryVariant">#145077</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F6AE2D</item>
+        <item name="android:statusBarColor">#145077</item>
+        <item name="android:navigationBarColor">#F6F7F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.NetLab" parent="Base.Theme.NetLab" />
+</resources>

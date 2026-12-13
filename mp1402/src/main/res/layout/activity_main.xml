@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F3F7FB" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="오늘 날씨" android:textColor="#14324A" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="도시 이름을 영어로 입력하세요. (예: Seoul, Busan, Tokyo)" android:textColor="#52616F" android:textSize="15sp" />
+    <EditText android:id="@+id/cityInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="도시 이름" android:imeOptions="actionSearch" android:inputType="textCapWords" android:singleLine="true" android:text="Seoul" />
+    <Button android:id="@+id/fetchButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="날씨 조회" android:textAllCaps="false" />
+    <ProgressBar android:id="@+id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:visibility="gone" />
+    <ImageView android:id="@+id/icon" android:layout_width="120dp" android:layout_height="120dp" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:importantForAccessibility="no" />
+    <TextView android:id="@+id/weatherText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:lineSpacingExtra="4dp" android:text="날씨 정보가 여기에 표시됩니다" android:textColor="#14324A" android:textSize="18sp" />
+</LinearLayout>
