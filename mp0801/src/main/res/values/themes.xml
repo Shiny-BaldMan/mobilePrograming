@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.Theme.DialogLab" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#6A4C93</item>
+        <item name="colorPrimaryVariant">#4E3570</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F4A259</item>
+        <item name="android:statusBarColor">#4E3570</item>
+        <item name="android:navigationBarColor">#F6F7F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.DialogLab" parent="Base.Theme.DialogLab" />
+</resources>

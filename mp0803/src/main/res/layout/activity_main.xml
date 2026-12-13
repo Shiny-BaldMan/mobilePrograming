@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FBF7F0" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="주머니 계산기" android:textColor="#3A2A55" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="버튼을 누르면 직접 만든 대화상자 안에서 계산기가 열립니다. 닫았다가 다시 열어도 값이 남아 있어요." android:textColor="#5B5466" android:textSize="15sp" />
+    <Button android:id="@+id/openButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:minHeight="52dp" android:text="계산기 열기" android:textAllCaps="false" />
+    <TextView android:id="@+id/lastResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:textColor="#3A2A55" android:textSize="18sp" />
+</LinearLayout>

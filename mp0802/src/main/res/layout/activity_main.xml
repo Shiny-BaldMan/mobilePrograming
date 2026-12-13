@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FBF7F0" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="몇 시 몇 분일까?" android:textColor="#3A2A55" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="그림의 시계와 오전/오후 표시를 보고 시계에서 같은 시각을 맞춰 보세요." android:textColor="#5B5466" android:textSize="15sp" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <ImageView android:id="@+id/questionImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:contentDescription="문제 시계" android:src="@drawable/question1" />
+            <ImageView android:id="@+id/answerImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginStart="50dp" android:layout_marginTop="20dp" android:contentDescription="정답 표시" android:src="@drawable/answer11" android:visibility="invisible" />
+            <ImageView android:id="@+id/periodImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|top" android:contentDescription="오전" android:src="@drawable/time_am" />
+        </FrameLayout>
+        <TextView android:id="@+id/resultText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:textColor="#3A2A55" android:textSize="18sp" />
+        <Button android:id="@+id/clockButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="52dp" android:text="시계 열어서 맞추기" android:textAllCaps="false" />
+        <Button android:id="@+id/nextButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="다른 문제" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

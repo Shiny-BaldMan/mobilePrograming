@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FBF7F0" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="오늘의 피자 만들기" android:textColor="#3A2A55" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="피자를 고르고 토핑을 얹은 뒤 주문해 보세요." android:textColor="#5B5466" android:textSize="15sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal">
+            <Button android:id="@+id/pizzaButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:minHeight="52dp" android:text="피자 고르기" android:textAllCaps="false" />
+            <Button android:id="@+id/toppingButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:enabled="false" android:minHeight="52dp" android:text="토핑 고르기" android:textAllCaps="false" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <ImageView android:id="@+id/emptyPlate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:contentDescription="빈 접시" android:src="@drawable/bg" />
+            <ImageView android:id="@+id/pizzaImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:contentDescription="선택한 피자" android:src="@drawable/pizza1" android:visibility="invisible" />
+            <ImageView android:id="@+id/topping0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal|top" android:layout_marginTop="44dp" android:importantForAccessibility="no" android:src="@drawable/topping1" android:visibility="invisible" />
+            <ImageView android:id="@+id/topping1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal|top" android:layout_marginTop="76dp" android:importantForAccessibility="no" android:src="@drawable/topping2" android:visibility="invisible" />
+            <ImageView android:id="@+id/topping2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:importantForAccessibility="no" android:src="@drawable/topping3" android:visibility="invisible" />
+            <ImageView android:id="@+id/topping3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal|top" android:layout_marginTop="92dp" android:importantForAccessibility="no" android:src="@drawable/topping4" android:visibility="invisible" />
+            <ImageView android:id="@+id/topping4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal|top" android:layout_marginTop="32dp" android:importantForAccessibility="no" android:src="@drawable/topping5" android:visibility="invisible" />
+        </FrameLayout>
+        <TextView android:id="@+id/pizzaName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:textColor="#3A2A55" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/toppingText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:textColor="#5B5466" android:textSize="16sp" />
+        <Button android:id="@+id/orderButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:enabled="false" android:minHeight="52dp" android:text="주문하기" android:textAllCaps="false" />
+        <LinearLayout android:id="@+id/deliveryBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:orientation="vertical" android:visibility="gone">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="배달 오토바이" android:src="@drawable/delivery" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="배달 출발! 조금만 기다려 주세요." android:textColor="#3A2A55" android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
