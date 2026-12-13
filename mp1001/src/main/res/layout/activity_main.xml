@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F7FA" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="곱셈 연습장" android:textColor="#22324A" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="앱을 껐다 켜도 정답률이 남아 있어요." android:textColor="#55606E" android:textSize="15sp" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp">
+        <ImageView android:id="@+id/board" android:layout_width="220dp" android:layout_height="wrap_content" android:adjustViewBounds="true" android:importantForAccessibility="no" android:src="@drawable/bg_quiz" />
+        <LinearLayout android:id="@+id/question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:orientation="horizontal">
+            <ImageView android:id="@+id/left" android:layout_width="44dp" android:layout_height="56dp" android:scaleType="fitCenter" />
+            <ImageView android:layout_width="44dp" android:layout_height="56dp" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/op1" />
+            <ImageView android:id="@+id/right" android:layout_width="44dp" android:layout_height="56dp" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </FrameLayout>
+    <EditText android:id="@+id/answerInput" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp" android:gravity="center" android:hint="정답 입력" android:imeOptions="actionDone" android:inputType="number" android:singleLine="true" android:textSize="22sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+        <Button android:id="@+id/resetButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:minHeight="52dp" android:text="기록 지우기" android:textAllCaps="false" />
+        <Button android:id="@+id/checkButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="52dp" android:text="정답 확인" android:textAllCaps="false" />
+    </LinearLayout>
+    <TextView android:id="@+id/stats" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:textColor="#C0392B" android:textSize="17sp" />
+</LinearLayout>
+</ScrollView>

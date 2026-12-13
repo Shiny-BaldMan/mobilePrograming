@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.Theme.StorageLab" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#3D5A80</item>
+        <item name="colorPrimaryVariant">#293F5C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#EE6C4D</item>
+        <item name="android:statusBarColor">#293F5C</item>
+        <item name="android:navigationBarColor">#F6F7F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.StorageLab" parent="Base.Theme.StorageLab" />
+</resources>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/insert" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F7FA" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <Button android:id="@+id/todayButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="오늘" />
+        <TextView android:id="@+id/dateText" android:freezesText="true" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textColor="#22324A" android:textSize="20sp" />
+        <Button android:id="@+id/calendarButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="달력" />
+    </LinearLayout>
+    <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:orientation="horizontal">
+        <RadioButton android:id="@+id/incomeRadio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="32dp" android:text="수입" />
+        <RadioButton android:id="@+id/expenseRadio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="지출" />
+    </RadioGroup>
+    <EditText android:id="@+id/purposeInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="용도 (예: 점심, 용돈)" android:inputType="text" android:singleLine="true" />
+    <EditText android:id="@+id/moneyInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="금액 (원)" android:inputType="number" android:singleLine="true" />
+    <EditText android:id="@+id/memoInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="top|start" android:hint="메모 (선택)" android:inputType="textMultiLine" android:minLines="4" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal">
+        <Button android:id="@+id/saveButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:minHeight="52dp" android:text="저장" android:textAllCaps="false" />
+        <Button android:id="@+id/listButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="52dp" android:text="목록 보기" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>

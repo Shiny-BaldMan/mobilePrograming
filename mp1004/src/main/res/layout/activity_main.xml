@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F7FA" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="20dp" android:paddingTop="16dp" android:paddingEnd="20dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="나의 가계부" android:textColor="#22324A" android:textSize="24sp" android:textStyle="bold" />
+        <Button android:id="@+id/searchButton" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="기간" android:textAllCaps="false" />
+        <Button android:id="@+id/addButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="추가" android:textAllCaps="false" />
+    </LinearLayout>
+    <TextView android:id="@+id/rangeText" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp" android:textColor="#55606E" android:textSize="15sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="#DCE3EC" android:orientation="horizontal" android:paddingStart="16dp" android:paddingTop="8dp" android:paddingEnd="16dp" android:paddingBottom="8dp">
+        <TextView android:layout_width="36dp" android:layout_height="wrap_content" android:text="번호" />
+        <TextView android:layout_width="44dp" android:layout_height="wrap_content" android:text="분류" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="용도" />
+        <TextView android:layout_width="96dp" android:layout_height="wrap_content" android:gravity="center" android:text="일자" />
+        <TextView android:layout_width="84dp" android:layout_height="wrap_content" android:gravity="end" android:text="금액" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/entryList" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:id="@+id/emptyText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="이 기간에는 기록이 없어요" android:textColor="#55606E" android:visibility="gone" />
+    </FrameLayout>
+    <TextView android:id="@+id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#3D5A80" android:gravity="center" android:padding="16dp" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+</LinearLayout>
